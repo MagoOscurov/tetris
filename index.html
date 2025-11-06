@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Moderno</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>TETRIS</h1>
+        <div class="game-wrapper">
+            <canvas id="tetris" width="300" height="600"></canvas>
+            <div class="side-panel">
+                <div class="score-board">
+                    <h3>Puntuación</h3>
+                    <div id="score">0</div>
+                </div>
+                <div class="level-board">
+                    <h3>Nivel</h3>
+                    <div id="level">1</div>
+                </div>
+                <div class="next-piece">
+                    <h3>Siguiente</h3>
+                    <canvas id="nextPiece" width="100" height="100"></canvas>
+                </div>
+                <button id="startButton">Nuevo Juego</button>
+                <div class="controls">
+                    <h3>Controles</h3>
+                    <p>← → : Mover</p>
+                    <p>↑ : Rotar</p>
+                    <p>↓ : Bajar</p>
+                    <p>Espacio: Caer</p>
+                    <p>P: Pausa</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="tetris.js"></script>
+</body>
+</html>
